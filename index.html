@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOIR CAFÉ — Fine Dining</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">NOIR</div>
+    <ul class="nav-links">
+      <li><a href="#home">Bosh sahifa</a></li>
+      <li><a href="#menu">Menyu</a></li>
+      <li><a href="#about">Biz haqimizda</a></li>
+      <li><a href="#gallery">Galereya</a></li>
+      <li><a href="#contact">Aloqa</a></li>
+    </ul>
+    <a href="#reservation" class="nav-cta">Bron qilish</a>
+    <button class="burger" id="burger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" class="mobile-link">Bosh sahifa</a></li>
+      <li><a href="#menu" class="mobile-link">Menyu</a></li>
+      <li><a href="#about" class="mobile-link">Biz haqimizda</a></li>
+      <li><a href="#gallery" class="mobile-link">Galereya</a></li>
+      <li><a href="#contact" class="mobile-link">Aloqa</a></li>
+      <li><a href="#reservation" class="mobile-link">Bron qilish</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-grain"></div>
+      <div class="hero-circles">
+        <div class="circle c1"></div>
+        <div class="circle c2"></div>
+        <div class="circle c3"></div>
+      </div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag animate-up delay-1">Toshkent, O'zbekiston — 2019</p>
+      <h1 class="hero-title animate-up delay-2">
+        <span class="italic">Mazali</span> taomlar<br />
+        <span class="outline-text">& Unutilmas</span><br />
+        kechalar
+      </h1>
+      <p class="hero-desc animate-up delay-3">
+        Har bir taom — bir hikoya. Har bir kecha — bir tajriba.<br />
+        NOIR CAFÉ sizni o'zgacha dunyoga taklif etadi.
+      </p>
+      <div class="hero-buttons animate-up delay-4">
+        <a href="#menu" class="btn btn-white">Menyuni ko'rish</a>
+        <a href="#reservation" class="btn btn-outline">Stol bron qilish</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Pastga aylantiring</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-badge">
+      <div class="badge-ring">
+        <svg viewBox="0 0 120 120" class="badge-svg">
+          <defs>
+            <path id="circle-text" d="M 60,60 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"/>
+          </defs>
+          <text class="badge-text">
+            <textPath href="#circle-text">AWARD WINNING · FINE DINING · SINCE 2019 ·</textPath>
+          </text>
+        </svg>
+        <div class="badge-star">★</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <span class="stat-num">200+</span>
+        <span class="stat-label">Taomlar</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num">50K+</span>
+        <span class="stat-label">Mijozlar</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num">5★</span>
+        <span class="stat-label">Reyting</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num">12+</span>
+        <span class="stat-label">Yil tajriba</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="section-header">
+      <span class="section-tag">Bizning menyu</span>
+      <h2 class="section-title">Tanlangan <em>Taomlar</em></h2>
+      <p class="section-desc">Eng yangi mahsulotlardan tayyorlangan, an'anaviy retseptlar asosida yaratilgan masterpiece taomlar</p>
+    </div>
+
+    <div class="menu-tabs">
+      <button class="tab active" data-tab="breakfast">Nonushta</button>
+      <button class="tab" data-tab="lunch">Tushlik</button>
+      <button class="tab" data-tab="dinner">Kechki ovqat</button>
+      <button class="tab" data-tab="drinks">Ichimliklar</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+      <!-- JS bilan to'ldiriladi -->
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-image">
+      <div class="about-img-placeholder">
+        <div class="img-decor">
+          <div class="img-circle"></div>
+          <div class="img-text">NOIR<br/>CAFÉ</div>
+        </div>
+      </div>
+      <div class="about-badge-float">
+        <span class="float-num">2019</span>
+        <span class="float-label">yildan buyon</span>
+      </div>
+    </div>
+    <div class="about-content">
+      <span class="section-tag">Biz haqimizda</span>
+      <h2 class="section-title">Oshpazlik — <em>san'at</em></h2>
+      <p class="about-text">
+        NOIR CAFÉ — bu shunchaki restoran emas. Bu — his-tuyg'ular, ta'mlar va 
+        xotiralar makoni. Biz har bir taomni sevgi bilan tayyorlaymiz va har bir 
+        mehmonni oilaning bir a'zosidek kutib olamiz.
+      </p>
+      <p class="about-text">
+        Bizning oshpazlar Yevropa va Osiyo oshxonalarini o'rganib, o'zbekona 
+        ta'mni global darajaga ko'tarishdi. Har bir ingrediyent sinchkovlik bilan 
+        tanlanadi, har bir taom — bir asar.
+      </p>
+      <div class="about-features">
+        <div class="feature">
+          <div class="feature-icon">🌿</div>
+          <div>
+            <h4>Yangi mahsulotlar</h4>
+            <p>Har kuni yangi, mahalliy fermerlardan</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">👨‍🍳</div>
+          <div>
+            <h4>Tajribali oshpazlar</h4>
+            <p>15+ yil tajribali professional jamoa</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🕯️</div>
+          <div>
+            <h4>Romantic muhit</h4>
+            <p>Har kecha — maxsus atmosfera</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="section-header">
+      <span class="section-tag">Galereya</span>
+      <h2 class="section-title">Ko'z <em>bayramlari</em></h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gal-item gal-large">
+        <div class="gal-placeholder gal-p1">
+          <span>Asosiy zal</span>
+        </div>
+      </div>
+      <div class="gal-item">
+        <div class="gal-placeholder gal-p2">
+          <span>Maxsus taomlar</span>
+        </div>
+      </div>
+      <div class="gal-item">
+        <div class="gal-placeholder gal-p3">
+          <span>Bar</span>
+        </div>
+      </div>
+      <div class="gal-item gal-wide">
+        <div class="gal-placeholder gal-p4">
+          <span>Ochiq terassa</span>
+        </div>
+      </div>
+      <div class="gal-item">
+        <div class="gal-placeholder gal-p5">
+          <span>Shirin taomlar</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="section-header light">
+      <span class="section-tag">Mijozlar fikri</span>
+      <h2 class="section-title">Ular nima <em>deyishdi</em></h2>
+    </div>
+    <div class="testimonial-track" id="testimonialTrack">
+      <div class="testimonial-slider" id="testimonialSlider">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"NOIR CAFÉ — Toshkentdagi eng yaxshi restoran! Ta'mlar ajoyib, xizmat mukammal. Har hafta kelaman."</p>
+          <div class="client">
+            <div class="client-avatar">AK</div>
+            <div>
+              <strong>Aziz Karimov</strong>
+              <span>Doimiy mijoz</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Romantic kechani shu yerda o'tkazdik. Muhit, musiqa, taomlar — hammasi benuqson. Rahmat NOIR jamoasiga!"</p>
+          <div class="client">
+            <div class="client-avatar">MR</div>
+            <div>
+              <strong>Malika Rahimova</strong>
+              <span>Instagram blogger</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Biznes uchrashuv uchun ideal joy. Professional muhit, tez xizmat, mazali taomlar. Hamkasblarimga tavsiya qilaman!"</p>
+          <div class="client">
+            <div class="client-avatar">JU</div>
+            <div>
+              <strong>Jahongir Umarov</strong>
+              <span>Tadbirkor</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Desert menyu ayniqsa tavsiya etaman — har bir shirinlik haqiqiy asar! Oshpazlariga tahsin."</p>
+          <div class="client">
+            <div class="client-avatar">NS</div>
+            <div>
+              <strong>Nilufar Salimova</strong>
+              <span>Food critic</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-dots" id="testimonialDots"></div>
+  </section>
+
+  <!-- RESERVATION -->
+  <section class="reservation" id="reservation">
+    <div class="reservation-content">
+      <div class="reservation-text">
+        <span class="section-tag">Bron qilish</span>
+        <h2 class="section-title">Stolingizni <em>band qiling</em></h2>
+        <p>Maxsus kechaingizni biz bilan o'tkazing. Oldindan bron qilish tavsiya etiladi.</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <strong>Telefon</strong>
+              <a href="tel:+998901234567">+998 90 123 45 67</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <strong>Manzil</strong>
+              <span>Mustaqillik ko'chasi 15, Toshkent</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🕐</span>
+            <div>
+              <strong>Ish vaqti</strong>
+              <span>Har kuni: 10:00 — 24:00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="reservation-form" id="reservationForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Ism Familiya</label>
+            <input type="text" placeholder="Aziz Karimov" required />
+          </div>
+          <div class="form-group">
+            <label>Telefon</label>
+            <input type="tel" placeholder="+998 90 000 00 00" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Sana</label>
+            <input type="date" required />
+          </div>
+          <div class="form-group">
+            <label>Vaqt</label>
+            <input type="time" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Mehmonlar soni</label>
+          <select>
+            <option>1 kishi</option>
+            <option>2 kishi</option>
+            <option selected>3-4 kishi</option>
+            <option>5-8 kishi</option>
+            <option>8+ kishi (Banket)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Maxsus xohish</label>
+          <textarea placeholder="Birthday, anniversary, yoki boshqa maxsus holatlar..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-black">Bron qilish ✓</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-map" id="contact">
+    <div class="map-placeholder">
+      <div class="map-pin">📍</div>
+      <p>Mustaqillik ko'chasi 15, Toshkent</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">NOIR</div>
+        <p>Toshkentning eng nufuzli restorani.<br />Her kecha — maxsus kecha.</p>
+        <div class="social-links">
+          <a href="#" class="social">in</a>
+          <a href="#" class="social">ig</a>
+          <a href="#" class="social">fb</a>
+          <a href="#" class="social">yt</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Havolalar</h4>
+        <ul>
+          <li><a href="#home">Bosh sahifa</a></li>
+          <li><a href="#menu">Menyu</a></li>
+          <li><a href="#about">Biz haqimizda</a></li>
+          <li><a href="#gallery">Galereya</a></li>
+          <li><a href="#reservation">Bron qilish</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Xizmatlar</h4>
+        <ul>
+          <li><a href="#">Fine Dining</a></li>
+          <li><a href="#">Banket zali</a></li>
+          <li><a href="#">Catering</a></li>
+          <li><a href="#">Private dining</a></li>
+          <li><a href="#">Yetkazib berish</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Aloqa</h4>
+        <p>Mustaqillik ko'chasi 15<br />Toshkent, O'zbekiston</p>
+        <p><a href="tel:+998901234567">+998 90 123 45 67</a></p>
+        <p><a href="mailto:info@noircafe.uz">info@noircafe.uz</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 NOIR CAFÉ. Barcha huquqlar himoyalangan.</p>
+      <p>Muhabbat bilan yaratilgan — Toshkent, O'zbekiston 🖤</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
